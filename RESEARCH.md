@@ -4,7 +4,7 @@ Drafty is a research project at the University of Rhode Island. We study how dat
 
 ## What we record
 
-When you use the **[{{DATASET_LABEL}}]({{TABLE_URL}})** table, Drafty records what you do there: the cells you view, the searches you make, the edits you make or cancel, and the flags you raise. Each visit gets an anonymous session id. Drafty does not ask for your name or email address.
+When you use the **[CS Professors](https://drafty-research.github.io/drafty/csprofs)** table, Drafty records what you do there: the cells you view, the searches you make, the edits you make or cancel, and the flags you raise. Each visit gets an anonymous session id. Drafty does not ask for your name or email address.
 
 This repository is public on GitHub. Your issues and comments here are visible to everyone, under your GitHub account, and we may study them alongside activity in the table.
 
@@ -14,4 +14,4 @@ We analyze this activity in aggregate (e.g., how long a flagged value takes to b
 
 ## Your choices
 
-Contributing is voluntary. You can view the table without editing it. If you would like us to remove your GitHub activity from our analysis, [open an issue](https://github.com/drafty-research/dataset-{{DATASET_NAME}}/issues/new/choose) in this repository.
+Contributing is voluntary. You can view the table without editing it. If you would like us to remove your GitHub activity from our analysis, [open an issue](https://github.com/drafty-research/dataset-csprofs/issues/new/choose) in this repository.

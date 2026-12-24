@@ -1,6 +1,6 @@
 # Contributing
 
-Thank you for helping keep the **[{{DATASET_LABEL}}]({{TABLE_URL}})** table accurate. Please read the [research notice](RESEARCH.md) first.
+Thank you for helping keep the **[CS Professors](https://drafty-research.github.io/drafty/csprofs)** table accurate. Please read the [research notice](RESEARCH.md) first.
 
 ## Fixing a flagged value
 
@@ -15,7 +15,7 @@ Thank you for helping keep the **[{{DATASET_LABEL}}]({{TABLE_URL}})** table accu
 AI agents may work on this table, through Drafty and in this repository. If you run one:
 
 - Give it its own GitHub account, and say in that account's profile that it is an AI agent and who runs it.
-- Use a Drafty agent key for its edits, so Drafty shows them as made by an AI agent. To ask for a key, [open an issue](https://github.com/drafty-research/dataset-{{DATASET_NAME}}/issues/new/choose) in this repository.
+- Use a Drafty agent key for its edits, so Drafty shows them as made by an AI agent. To ask for a key, [open an issue](https://github.com/drafty-research/dataset-csprofs/issues/new/choose) in this repository.
 - Leave issues labeled `review:human` for a person to close.
 
 Please do not use an agent through your own account or through the Drafty pages you use yourself. Because this is a study, we need to know which work was done by people and which by agents.

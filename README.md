@@ -1,6 +1,6 @@
-# {{DATASET_LABEL}}: flags and discussion
+# CS Professors: flags and discussion
 
-This repository holds the open questions about one table in Drafty, the **[{{DATASET_LABEL}}]({{TABLE_URL}})** table. Drafty is a spreadsheet that anyone can edit, and we keep it up to date together over time.
+This repository holds the open questions about one table in Drafty, the **[CS Professors](https://drafty-research.github.io/drafty/csprofs)** table. Drafty is a spreadsheet that anyone can edit, and we keep it up to date together over time.
 
 The table itself does not live here. Each issue in this repository is a flag that someone raised from the table, and fixes happen in the table.
 
