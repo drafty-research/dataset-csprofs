@@ -26,4 +26,4 @@ Disagreements about data are normal. Point to sources, and assume good intent.
 
 ## License
 
-The documents in this repository are dedicated to the public domain under [CC0 1.0](LICENSE). By commenting, you agree to share your comments the same way.
+The documents in this repository are shared under [CC BY 4.0](LICENSE). By commenting, you agree to share your comments the same way.
